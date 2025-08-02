@@ -1,0 +1,21 @@
+{
+  "name": "nuxt-app",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@maxel01/vue-leaflet": "1.0.0-alpha.0",
+    "@vue-leaflet/vue-leaflet": "^0.10.1",
+    "leaflet": "2.0.0-alpha",
+    "nuxt": "^4.0.1",
+    "vue": "^3.5.17",
+    "vue-leaflet-v2": "link:..\\vue-leaflet",
+    "vue-router": "^4.5.1"
+  }
+}
